@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Mio Script
+Comment=Esegue i miei comandi preferiti
+Exec=bash -c "cd Desktop; python3 server.py; read -p 'Premi Invio per chiudere...' -n1 -s"
+Terminal=true
+Type=Application
+Categories=Utility;
